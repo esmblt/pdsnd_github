@@ -176,6 +176,7 @@ def user_stats(df):
 def main():
     while True:
         # Main loop to continuously run the program until the user decides to exit.
+        # Get user input for filters and load the corresponding dataset.
         city, month, day = get_filters()
         df = load_data(city, month, day)
 
